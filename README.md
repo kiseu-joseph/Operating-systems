@@ -1,5 +1,4 @@
 # Operating-systems
-# Operating Systems
 
 This repository contains documentation and practical guides for installing, configuring, and troubleshooting operating systems.
 
